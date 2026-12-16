@@ -22,5 +22,4 @@ jobs:
       - name: Verificar os tipos
         run: npm run typecheck
 
-      - name: Provocar erro proposital
-        run: exit 1
+      
